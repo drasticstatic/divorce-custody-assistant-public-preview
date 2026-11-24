@@ -90,6 +90,12 @@ KNOWN_ORGS = [
     "psychedelicsinrecovery",
     "psanctuarychurch",
     "psanctuary",
+    # Added 2026-11-24, after Christopher pointed to the ten organisations he now has.
+    "taylordwraps",
+    "WILSONSLAWNMAINTENANCE",
+    "TMadeAlex",
+    "FindYourFeathers",
+    "RhebekahStar",
 ]
 
 # Public-preview publishing target. Cross-links in every generated markdown
@@ -103,6 +109,32 @@ HOMEPAGE_URL = (f"https://{PUBLIC_PREVIEW_OWNER}.github.io/"
                 f"{PUBLIC_PREVIEW_REPO}/")
 BLOB_BASE = (f"https://github.com/{PUBLIC_PREVIEW_OWNER}/{PUBLIC_PREVIEW_REPO}"
              f"/blob/main/vocational-compliance")
+
+# Shown at the top of the court copy only (the public files carry no dollar figures to explain). Added 2026-11-24 at
+# Christopher's request, so a reader of the figures knows what they are and what they are not.
+COURT_NOTE_HTML = (
+    '<aside class="court-note" role="note" style="max-width:860px;margin:16px auto 18px;text-align:left;padding:14px 18px;border:1px solid var(--border);'
+    'border-left:4px solid var(--accent-2);border-radius:12px;background:var(--panel);color:var(--text);'
+    'font-size:.95rem;line-height:1.55">'
+    '<strong>About the dollar figures in this copy.</strong> '
+    'This copy quotes each commit message as it was written at the time, dollar figures included. '
+    'Those figures are working notes, not a statement of income. '
+    'A trading result quoted here (a day&rsquo;s or a week&rsquo;s net, for example) is what the trading account showed '
+    'at the time; on a prop-firm evaluation or funded account that is not money paid to Christopher, and only a payout is. '
+    'Only figures that happened to be written into a commit message appear, so they are neither complete nor a measure '
+    'of regular income. Money Christopher actually received, from trading or from anyone else, is recorded with its date '
+    'in his income records and income statement, and those are the figures to rely on. '
+    'The public copy of this exhibit leaves every dollar figure out.'
+    '</aside>'
+)
+
+
+def add_court_note(text: str) -> str:
+    """Place COURT_NOTE_HTML under the title lines, before the header's buttons (the court copy's only layout change)."""
+    anchor = '<div class="hero-btns">'
+    assert text.count(anchor) == 1, "expected exactly one hero-btns block in the exhibit page"
+    return text.replace(anchor, COURT_NOTE_HTML + "\n" + anchor, 1)
+
 
 # File-name stems/patterns for the generated artifact family.
 INDEX_FILE = "exhibit-4-log.md"
@@ -756,7 +788,7 @@ def classify(commit: Commit) -> dict:
     return DEFAULT_CATEGORY
 
 
-def sanitize_message(msg: str) -> str:
+def sanitize_message(msg: str, keep_amounts: bool = False) -> str:
     """Strip any accidental PII / secrets from a commit subject line before it
     is quoted into the public log. Aggressive but safe: removes anything that
     looks like an email, a long hex string, or an `=`-style secret assignment."""
@@ -767,9 +799,10 @@ def sanitize_message(msg: str) -> str:
     # above because the "0x" prefix breaks hex-run contiguity. Added specifically
     # ahead of any repo whose commits may reference a real funded wallet.
     s = re.sub(r"\b0x[0-9a-fA-F]{20,}\b", "[wallet-redacted]", s)
-    # Dollar amounts (Nov 23): an income or payment figure in a quoted subject is a specific figure the case can
-    # turn on, and this public log never carries those. The private repositories keep the original text.
-    s = re.sub(r"(?<![\w$])\$\s?\d+(?:,\d{3})*(?:\.\d+)?(?:\s?[kKmM]\b)?", "[amount]", s)
+    # Dollar amounts (Nov 23): blanked in the public files, where figures add nothing a reader needs; kept in the
+    # court copy (child-support/exhibit-4-court-copy.html), which is never published.
+    if not keep_amounts:
+        s = re.sub(r"(?<![\w$])\$\s?\d+(?:,\d{3})*(?:\.\d+)?(?:\s?[kKmM]\b)?", "[amount]", s)
     # Base58-style keys/addresses (Solana pubkeys/private keys, ~32-44 chars,
     # no 0/O/I/l). Same rationale as above — defense in depth, not a guarantee.
     s = re.sub(r"\b[1-9A-HJ-NP-Za-km-z]{32,44}\b", "[key-redacted]", s)
@@ -830,7 +863,7 @@ def gather_commits(api: GitHubAPI, since: str, until: str,
 
 
 def build_weeks(commits: list[Commit], start: datetime,
-                end: datetime) -> list[Week]:
+                end: datetime, keep_amounts: bool = False) -> list[Week]:
     weeks: dict[datetime, Week] = {}
     # Align EVERYTHING to Monday-anchored weeks (US work-search weeks run
     # Sun-Sat by convention, but Monday-anchored bucketing is unambiguous and
@@ -858,7 +891,7 @@ def build_weeks(commits: list[Commit], start: datetime,
             commit_date=c.date.date().isoformat(),
             repo=c.repo,
             category=rubric["category"],
-            description=sanitize_message(c.one_line),
+            description=sanitize_message(c.one_line, keep_amounts),
             proof_url=c.html_url or f"https://github.com/{ACCOUNT}/{c.repo}/commit/{c.sha}",
             hours=rubric["hours"],
             action=rubric["action"],
@@ -1974,7 +2007,24 @@ def main(argv: list[str]) -> int:
     p.add_argument("--out", default=None,
                    help="Output path for the TOC index (default: "
                         "vocational-compliance/exhibit-4-log.md)")
+    p.add_argument("--court-copy", default=None,
+                   help="where to write the court copy, which keeps dollar amounts "
+                        "(default: child-support/exhibit-4-court-copy.html; 'none' skips it)")
+    p.add_argument("--without-hidden-names", action="store_true",
+                   help="build even though the local hidden-names list "
+                        "(privatewitness-local/paths.json) is missing; names "
+                        "on it would then print in full")
     args = p.parse_args(argv)
+    # A fresh clone or worktree has no local hidden-names list (it is gitignored), and without it every
+    # name on that list prints in full instead of "[private project]" (happened in a scratch rebuild on
+    # 2026-11-23, caught before commit). Refuse rather than build silently unmasked.
+    if not args.without_hidden_names and not (
+            os.path.exists(privatewitness_scan.LOCAL_PATHS_PATH) and _SUPPRESS_TERMS):
+        print("build_vocational_log: the hidden-names list is missing or empty:\n  "
+              f"{privatewitness_scan.LOCAL_PATHS_PATH}\n"
+              "Copy it from your main clone (it is never committed), or pass "
+              "--without-hidden-names if you mean it.", file=sys.stderr)
+        return 2
     # Default --until to today (UTC) so each regen auto-extends through the
     # present — after the conference we re-run and the log appends for the
     # followup hearing without touching the flags.
@@ -2022,28 +2072,30 @@ def main(argv: list[str]) -> int:
     except Exception as exc:  # noqa: BLE001 - deliberately broad, see above
         print(f"  [privatewitness] skipped: {exc}", file=sys.stderr)
         pw_commits_by_week = {}
-    private_weeks: list[Week] = []
-    for wk_start, raw_commits in sorted(pw_commits_by_week.items()):
-        pw_rows = []
-        for c in raw_commits:
-            # classify() only reads .repo/.message — reuse it via a throwaway
-            # Commit so private and public rows share one rubric, not two.
-            rubric = classify(Commit(repo=c["repo"], sha=c["sha"], date=c["date"],
-                                     message=c["message"], html_url="",
-                                     author_login="", author_email=""))
-            pw_rows.append(PrivateWitnessRow(
-                commit_date=c["date"].date().isoformat(),
-                repo=c["repo"],
-                category=rubric["category"],
-                description=sanitize_message(c["message"]),
-                sha=c["sha"],
-                hours=rubric["hours"],
-                action=rubric["action"],
-                equiv_label=rubric["equiv"],
-            ))
-        private_weeks.append(Week(start=wk_start, end=wk_start + timedelta(days=6),
-                                  private_witness=pw_rows))
-    by_month_private = group_months(private_weeks)
+    def private_tree(keep_amounts: bool = False) -> "dict[str, list[Week]]":
+        private_weeks: list[Week] = []
+        for wk_start, raw_commits in sorted(pw_commits_by_week.items()):
+            pw_rows = []
+            for c in raw_commits:
+                # classify() only reads .repo/.message — reuse it via a throwaway
+                # Commit so private and public rows share one rubric, not two.
+                rubric = classify(Commit(repo=c["repo"], sha=c["sha"], date=c["date"],
+                                         message=c["message"], html_url="",
+                                         author_login="", author_email=""))
+                pw_rows.append(PrivateWitnessRow(
+                    commit_date=c["date"].date().isoformat(),
+                    repo=c["repo"],
+                    category=rubric["category"],
+                    description=sanitize_message(c["message"], keep_amounts),
+                    sha=c["sha"],
+                    hours=rubric["hours"],
+                    action=rubric["action"],
+                    equiv_label=rubric["equiv"],
+                ))
+            private_weeks.append(Week(start=wk_start, end=wk_start + timedelta(days=6),
+                                      private_witness=pw_rows))
+        return group_months(private_weeks)
+    by_month_private = private_tree()
 
     total_commits = sum(w.commit_count for w in weeks)
     by_month = group_months(weeks)
@@ -2072,6 +2124,19 @@ def main(argv: list[str]) -> int:
     html_len = write_html(weeks, by_month_private, args.since, args.until,
                           total_commits, html_path)
     print(f"Wrote {html_path} ({html_len} chars)", file=sys.stderr)
+
+    # Court copy: the same page with dollar amounts kept, in a private folder the public preview never carries.
+    if args.court_copy != "none":
+        court_path = args.court_copy or os.path.join(os.path.dirname(base_dir), "child-support",
+                                                     "exhibit-4-court-copy.html")
+        text = render_html(build_weeks(commits, start, end, keep_amounts=True), private_tree(keep_amounts=True),
+                           args.since, args.until, total_commits, court_path)
+        text = add_court_note(text)
+        text = text.replace('href="privatewitness-registry.json"',
+                            f'href="{blob_url("privatewitness-registry.json")}"')
+        with open(court_path, "w", encoding="utf-8") as fh:
+            fh.write(text + "\n")
+        print(f"Wrote {court_path} ({len(text)} chars, court copy with amounts)", file=sys.stderr)
     return 0
 
 

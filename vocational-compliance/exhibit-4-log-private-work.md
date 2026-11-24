@@ -1,7 +1,7 @@
 # Exhibit 4 — Private Work (Attested, Not Independently Verifiable)
 
 **Reporting period:** 2026-01-01 → 2026-11-24  
-**Total attested commits:** 492  
+**Total attested commits:** 493  
 _Part of the full Exhibit 4 — [table of contents](https://github.com/drasticstatic/divorce-custody-assistant-public-preview/blob/main/vocational-compliance/exhibit-4-log.md) · interactive view: [exhibit-4.html](https://drasticstatic.github.io/divorce-custody-assistant-public-preview/vocational-compliance/exhibit-4.html) · [public-preview homepage](https://drasticstatic.github.io/divorce-custody-assistant-public-preview/)_
 
 This section exists because Exhibit 4's normal table can only ever see PUBLIC GitHub commit history — real work in a repo that is private by design (no public mirror) is otherwise invisible to it. Rows below name the real repo and use the SAME category rubric and message sanitization as the public table (see `privatewitness_scan.py` and `build_vocational_log.py`'s `classify()`/`sanitize_message()`), but each one carries a real **local** commit SHA instead of a github.com URL — a git-verifiable attestation the account owner can produce the underlying commit for on request, not a link a reader can independently follow the way a public row's link can. See `vocational-compliance/privatewitness-registry.json` for exactly which repos are in scope here and which were reviewed and excluded (and why).
@@ -637,6 +637,7 @@ This section exists because Exhibit 4's normal table can only ever see PUBLIC Gi
 | Date | Category | Activity / Description | Attestation (repo — local commit SHA) | Equivalence |
 |---|---|---|---|---|
 | 2026-11-23 | Product Management | Journal: 2026-11-22 — 6124 activity, 5604 analysis, 0 trade events, 4780 quoted candidates | **trading-bot_arbitrage_DAPPUv3_hardhat_UNI-CAKE**<br>`2b66dd7` (local, not on github.com) | 4 hrs (Hours (product management / startup labor)) |
+| 2026-11-24 | Product Management | Journal: 2026-11-23 — 7282 activity, 6498 analysis, 0 trade events, 5582 quoted candidates | **trading-bot_arbitrage_DAPPUv3_hardhat_UNI-CAKE**<br>`b784892` (local, not on github.com) | 4 hrs (Hours (product management / startup labor)) |
 
 ---
 

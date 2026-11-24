@@ -3,9 +3,9 @@
 **Maintainer:** drasticstatic  
 **Reporting period:** 2026-01-01 → 2026-11-24  
 **Generated:** 2026-11-24 (regenerable via `vocational-compliance/build_vocational_log.py`)  
-**Public commits attributed in range:** 3319  
+**Public commits attributed in range:** 3382  
 **Active development weeks:** 44 / 48  
-**Aggregate equivalence:** 14759 product development hours · 140 job-search actions  
+**Aggregate equivalence:** 15047 product development hours · 140 job-search actions  
 
 ---
 
@@ -210,8 +210,8 @@ verified evidence rather than a placeholder frame.
 | July 2026 | [`exhibit-4-log-2026-07.md`](https://github.com/drasticstatic/divorce-custody-assistant-public-preview/blob/main/vocational-compliance/exhibit-4-log-2026-07.md) | [exhibit-4.html#2026-07](https://drasticstatic.github.io/divorce-custody-assistant-public-preview/vocational-compliance/exhibit-4.html#2026-07) | 34 | 147 | 0 |
 | August 2026 | [`exhibit-4-log-2026-08.md`](https://github.com/drasticstatic/divorce-custody-assistant-public-preview/blob/main/vocational-compliance/exhibit-4-log-2026-08.md) | [exhibit-4.html#2026-08](https://drasticstatic.github.io/divorce-custody-assistant-public-preview/vocational-compliance/exhibit-4.html#2026-08) | 152 | 691 | 32 |
 | September 2026 | [`exhibit-4-log-2026-09.md`](https://github.com/drasticstatic/divorce-custody-assistant-public-preview/blob/main/vocational-compliance/exhibit-4-log-2026-09.md) | [exhibit-4.html#2026-09](https://drasticstatic.github.io/divorce-custody-assistant-public-preview/vocational-compliance/exhibit-4.html#2026-09) | 675 | 3069 | 40 |
-| October 2026 | [`exhibit-4-log-2026-10.md`](https://github.com/drasticstatic/divorce-custody-assistant-public-preview/blob/main/vocational-compliance/exhibit-4-log-2026-10.md) | [exhibit-4.html#2026-10](https://drasticstatic.github.io/divorce-custody-assistant-public-preview/vocational-compliance/exhibit-4.html#2026-10) | 1009 | 4424 | 18 |
-| November 2026 | [`exhibit-4-log-2026-11.md`](https://github.com/drasticstatic/divorce-custody-assistant-public-preview/blob/main/vocational-compliance/exhibit-4-log-2026-11.md) | [exhibit-4.html#2026-11](https://drasticstatic.github.io/divorce-custody-assistant-public-preview/vocational-compliance/exhibit-4.html#2026-11) | 447 | 1937 | 22 |
+| October 2026 | [`exhibit-4-log-2026-10.md`](https://github.com/drasticstatic/divorce-custody-assistant-public-preview/blob/main/vocational-compliance/exhibit-4-log-2026-10.md) | [exhibit-4.html#2026-10](https://drasticstatic.github.io/divorce-custody-assistant-public-preview/vocational-compliance/exhibit-4.html#2026-10) | 1014 | 4444 | 18 |
+| November 2026 | [`exhibit-4-log-2026-11.md`](https://github.com/drasticstatic/divorce-custody-assistant-public-preview/blob/main/vocational-compliance/exhibit-4-log-2026-11.md) | [exhibit-4.html#2026-11](https://drasticstatic.github.io/divorce-custody-assistant-public-preview/vocational-compliance/exhibit-4.html#2026-11) | 505 | 2205 | 22 |
 
 ---
 
