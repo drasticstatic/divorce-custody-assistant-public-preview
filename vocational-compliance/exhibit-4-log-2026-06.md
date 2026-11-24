@@ -4,7 +4,7 @@ _Part of the full Exhibit 4 — [table of contents](https://github.com/drasticst
  · [public-preview homepage](https://drasticstatic.github.io/divorce-custody-assistant-public-preview/)_
 
 **Reporting month:** June 2026  
-**Commits this month:** 29 · **Hours-equiv:** 128 · **Actions-equiv:** 0
+**Commits this month:** 32 · **Hours-equiv:** 140 · **Actions-equiv:** 0
 
 ---
 
@@ -12,11 +12,15 @@ _Part of the full Exhibit 4 — [table of contents](https://github.com/drasticst
 
 **Compliance target (context):** 8 attributable actions/week
 
-_No attributable commits recorded this week._
+_Commits this week:_ 3 · _Hours-equiv:_ 12 · _Actions-equiv:_ 0
 
 ### Weekly Vocational Activity & Work-Search & Effort Report
 
-_No attributable commits recorded this week._
+| Date | Category | Activity / Description | Proof (repo — full commit URL) | Equivalence |
+|---|---|---|---|---|
+| 2026-06-02 | Product Management | Update README.md | **free-claude-code**<br>https://github.com/drasticstatic/free-claude-code/commit/f9535501851b3bd8f284d433a56776749f932fef | 4 hrs (Hours (product management / startup labor)) |
+| 2026-06-02 | Product Management | Update pyproject.toml | **free-claude-code**<br>https://github.com/drasticstatic/free-claude-code/commit/0a13262a0dbb32723caa94fe812989db4929f369 | 4 hrs (Hours (product management / startup labor)) |
+| 2026-06-05 | Product Management | Update README.md | **free-claude-code**<br>https://github.com/drasticstatic/free-claude-code/commit/e1de39b39f7f98e6f80588ccffd0037b4e375325 | 4 hrs (Hours (product management / startup labor)) |
 
 ---
 
@@ -43,15 +47,15 @@ _Commits this week:_ 10 · _Hours-equiv:_ 50 · _Actions-equiv:_ 0
 | Date | Category | Activity / Description | Proof (repo — full commit URL) | Equivalence |
 |---|---|---|---|---|
 | 2026-06-16 | Product Management | sync 2026-06-16 — initial public preview sync from private dev repo | **iamoneself-public-preview**<br>https://github.com/drasticstatic/iamoneself-public-preview/commit/b0a2bdb6ea619cff994fba0be0cb3724f718cfae | 4 hrs (Hours (product management / startup labor)) |
-| 2026-06-16 | Product Management | init 2026-06-16 — scaffold findyourfeathers from iamoneself architecture | **anthropas-argus-alfred-public-preview**<br>https://github.com/drasticstatic/anthropas-argus-alfred-public-preview/commit/61c6d5d4b030788d211b5a556ab09aaf58eaf1f7 | 4 hrs (Hours (product management / startup labor)) |
+| 2026-06-16 | Product Management | init 2026-06-16 — scaffold findyourfeathers from iamoneself architecture | **anthropas-argus-alfred-public-preview**<br>https://github.com/drasticstatic/anthropas-argus-alfred-public-preview/commit/0272b9c1e88fe779fbf2eec657e851be89efec61 | 4 hrs (Hours (product management / startup labor)) |
 | 2026-06-17 | Code Deployment | Add deploy workflow for GitHub Pages | **iamoneself-public-preview**<br>https://github.com/drasticstatic/iamoneself-public-preview/commit/d1d6ca25b0846b0f9413bb1689fc57c4a4d4a4b0 | 6 hrs (Hours (technical portfolio build)) |
 | 2026-06-17 | Code Deployment | Add deploy workflow for GitHub Pages | **findyourfeathers-public-preview**<br>https://github.com/drasticstatic/findyourfeathers-public-preview/commit/37aa8bc6dd9faf7d0e226807a842bc3b4ca81c6c | 6 hrs (Hours (technical portfolio build)) |
 | 2026-06-17 | Product Management | Initial commit | **findyourfeathers-public-preview**<br>https://github.com/drasticstatic/findyourfeathers-public-preview/commit/0199cd738640d1efa22be10bb3d145f0fdf420d8 | 4 hrs (Hours (product management / startup labor)) |
 | 2026-06-17 | Code Deployment | Update deploy workflow | **findyourfeathers-public-preview**<br>https://github.com/drasticstatic/findyourfeathers-public-preview/commit/a98d285f46069fe2805e16d87ced952a085c51ed | 6 hrs (Hours (technical portfolio build)) |
 | 2026-06-17 | Code Deployment | Update deploy workflow | **iamoneself-public-preview**<br>https://github.com/drasticstatic/iamoneself-public-preview/commit/d276c6a3f29a02a64cee11abab413c7da48842fc | 6 hrs (Hours (technical portfolio build)) |
 | 2026-06-17 | Code Deployment | Update deploy workflow | **findyourfeathers-public-preview**<br>https://github.com/drasticstatic/findyourfeathers-public-preview/commit/bfe536fcbb06f5dc34352c5f3aea0fbae87de72c | 6 hrs (Hours (technical portfolio build)) |
-| 2026-06-20 | Product Management | docs: add dbrx-instruct model + rate-limit troubleshooting to FREE_MODEL_SETUP | **anthropas-argus-alfred-public-preview**<br>https://github.com/drasticstatic/anthropas-argus-alfred-public-preview/commit/c8dfe4c08796d2301163f3165750025b66bdadc3 | 4 hrs (Hours (product management / startup labor)) |
-| 2026-06-20 | Product Management | docs: update dbrx battle note — lower free-tier capacity, recommend /model only | **anthropas-argus-alfred-public-preview**<br>https://github.com/drasticstatic/anthropas-argus-alfred-public-preview/commit/3a9ac7f939315371b53f183fc31416e6c2156b0c | 4 hrs (Hours (product management / startup labor)) |
+| 2026-06-20 | Product Management | docs: add dbrx-instruct model + rate-limit troubleshooting to FREE_MODEL_SETUP | **anthropas-argus-alfred-public-preview**<br>https://github.com/drasticstatic/anthropas-argus-alfred-public-preview/commit/1b7405d2b231d0930913dfdf173b608821d34696 | 4 hrs (Hours (product management / startup labor)) |
+| 2026-06-20 | Product Management | docs: update dbrx battle note — lower free-tier capacity, recommend /model only | **anthropas-argus-alfred-public-preview**<br>https://github.com/drasticstatic/anthropas-argus-alfred-public-preview/commit/bf917d29efc573448554d2a24ac3f2c62a6dbf12 | 4 hrs (Hours (product management / startup labor)) |
 
 ---
 

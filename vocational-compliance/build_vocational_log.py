@@ -767,6 +767,9 @@ def sanitize_message(msg: str) -> str:
     # above because the "0x" prefix breaks hex-run contiguity. Added specifically
     # ahead of any repo whose commits may reference a real funded wallet.
     s = re.sub(r"\b0x[0-9a-fA-F]{20,}\b", "[wallet-redacted]", s)
+    # Dollar amounts (Nov 23): an income or payment figure in a quoted subject is a specific figure the case can
+    # turn on, and this public log never carries those. The private repositories keep the original text.
+    s = re.sub(r"(?<![\w$])\$\s?\d+(?:,\d{3})*(?:\.\d+)?(?:\s?[kKmM]\b)?", "[amount]", s)
     # Base58-style keys/addresses (Solana pubkeys/private keys, ~32-44 chars,
     # no 0/O/I/l). Same rationale as above — defense in depth, not a guarantee.
     s = re.sub(r"\b[1-9A-HJ-NP-Za-km-z]{32,44}\b", "[key-redacted]", s)

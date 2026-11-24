@@ -1,4 +1,27 @@
+<!-- readme-standard: 2026-11-02 -->
+<div align="center">
+
+<img src="assets/banner.svg" width="100%" alt="A broken chain, its ends lifting apart.">
+
 # 🔏 Divorce & Custody Assistant ⛓️‍💥
+
+*The working repository stays private. Its public preview shows only what has been chosen for it.*
+
+![Source](https://img.shields.io/badge/Source-private-334155?style=flat-square)
+![Public lane](https://img.shields.io/badge/Public_lane-allowlist-475569?style=flat-square)
+![For](https://img.shields.io/badge/For-its_owner_and_his_helpers-64748b?style=flat-square)
+
+<img src="assets/icons/map-pin.svg" width="16" height="16" alt=""> **You are here:** drasticstatic lab › this repository (private) → its public preview · `main` is the working branch
+
+</div>
+
+## <img src="assets/icons/compass.svg" width="24" height="24" alt=""> TL;DR
+
+1. <img src="assets/icons/lock.svg" width="16" height="16" alt=""> **What this is.** A private working repository with a public preview. The description below says what it is for.
+2. <img src="assets/icons/users-round.svg" width="16" height="16" alt=""> **Who it is for.** Its owner and the helpers he asks.
+3. <img src="assets/icons/footprints.svg" width="16" height="16" alt=""> **Do this first.** Read on. New root folders are private until someone classifies them for the public lane.
+
+---
 
 > Privacy-first, AI-assisted case management for pro se litigation support
 
@@ -40,7 +63,7 @@ The public mirror is automated from the private repo, but private-by-default rul
 
 Built and maintained with **Anthropic's Claude** (Claude Code CLI + NVIDIA NIM).
 
-**Alfred** is the primary operator for this workspace — running in both Anthropic (full quality) and NVIDIA NIM (free-tier, for research and housekeeping) modes. Alfred handles infrastructure, git ops, AGENT-SYNC coordination, session pickups, and anything that doesn't require deep case context.
+**Alfred** is the primary operator for this workspace — running in both Anthropic (full quality) and NVIDIA NIM (free-tier, for research and housekeeping) modes. Alfred handles infrastructure, git ops, agent coordination, session pickups, and anything that doesn't require deep case context.
 
 **🌐 [Who Is Alfred? →](https://drasticstatic.github.io/anthropas-argus-alfred-public-preview/)** &nbsp;&nbsp;<big>·&nbsp;&amp;&nbsp;·</big>&nbsp;&nbsp; [👀 View Sample Marp Deck 📰](https://drasticstatic.github.io/anthropas-argus-alfred-public-preview/alfred-palette-sample.marp.html)
 
@@ -103,3 +126,8 @@ Alongside the vocational compliance record, the public preview carries a second 
 - 📄 **Two pages, one purpose.** `index.html` carries a minimal entry point — a title, a one-line description, and a link — matching the same container pattern as the Exhibit 4 entry point. The detail lives on a dedicated page, `custody-factors/custody-factors.html`: a frozen header with the site navigation, a parallax family watermark, the factors presented as an accordion (so a reader opens what they want to read rather than scrolling past everything at once), a glass modal that expands on the reasoning behind the custody request without crowding the page's opening, and a closing note in the site's voice. A raw Markdown companion (`custody-factors/custody-factors.md`) carries the same content in plain form for anyone who wants to read or link the source text directly.
 - 🕊️ **Editorial posture.** The safety cluster is presented as pure statutory structure — the page does not assert findings, conclusions, or characterizations that require a verified source record to state publicly. Where a hedge is necessary (for example, the status of a protective order), it is stated narrowly and only where it's directly relevant, never asserted in the page's opening framing. The goal throughout is to be readable without minimizing the law, and direct without arguing at the reader.
 
+## <img src="assets/icons/git-pull-request.svg" width="24" height="24" alt=""> Suggest a change
+
+Noticed something? Open an [issue](../../issues) or a pull request against `main`; Christopher reads them and a person with the role merges. Not on GitHub? Reach him through any channel on [his profile](https://github.com/drasticstatic). On the public preview, please open an issue rather than a pull request: its files are synced from the private source, so a change made only there would be overwritten.
+
+<sub>The front door follows the living [README standard](https://github.com/drasticstatic/my-template/blob/main/README-STANDARD.md). Copy it, improve it.</sub>

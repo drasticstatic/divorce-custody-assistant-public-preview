@@ -8,8 +8,8 @@ body. The commit touched a publicly-synced path, so the full message went
 live on the public mirror. build_vocational_log.py's sanitize_message() now
 scrubs that term from EXHIBIT CONTENT — but nothing was checking the actual
 git commit messages themselves before they left the machine. This closes that
-gap, per the finding in AGENT-SYNC/created-by-mystarch/
-2026-09-04_leaked-commit-message-scrub-RESOLVED.md.
+gap, per an internal incident writeup from 2026-09-04 (kept out of public docs,
+same as the rest of the fleet's cross-agent coordination notes).
 
 This deliberately does NOT run in GitHub Actions / sync-public.yml: the most
 sensitive terms live only in privatewitness-local/paths.json's
