@@ -96,7 +96,100 @@ KNOWN_ORGS = [
     "TMadeAlex",
     "FindYourFeathers",
     "RhebekahStar",
+    # Added 2026-12-16: the eleventh and twelfth (Christopher, Dec 16, 2026).
+    "MarketAthlete",
+    "EntheoCommunity",
 ]
+
+# The organisations the maintainer builds for, each on its own line of the exhibit with a link to its GitHub home
+# (Christopher, Dec 16, 2026: "all 12 gh orgs on separate line items and spoken to in description with hyperlinks to
+# all their gh homes ... same with Fortuna"). What each one is comes from its own public GitHub profile; the role is
+# stated plainly. This list is public: no money, no private names, no party names. One tuple per organisation:
+# (GitHub login, display name, website or "", what it is, the maintainer's role).
+ORG_DIRECTORY = [
+    ("Octagon-Religious-Research-Group-ORG", "Octagon Religious Research Group (O-R-G)", "https://orgspirituality.org/",
+     "A religious research group and its network of spirituality centers.",
+     "Owns and runs its GitHub home, builds and maintains its websites, and built X.A.N.D.E.R., its Discord "
+     "research assistant. Further proposals are with the group for review."),
+    ("theholyearthfoundation", "The Holy Earth Foundation (THEF)", "https://www.iamoneself.com/",
+     "A nonprofit foundation: the I Am One Self retreat portal and a visionary artist's site.",
+     "Website administration and systems work on both sites and the foundation's workspace."),
+    ("psychedelicsinrecovery", "Psychedelics in Recovery\u00ae (PIR)", "https://www.psychedelicsinrecovery.org/",
+     "A twelve-step recovery fellowship and 501(c)(3) nonprofit.",
+     "Volunteer webmaster and Literature Committee chair; built the De Vine News submission hub and the A.L.E.X. "
+     "Discord helper."),
+    ("psanctuarychurch", "Psanctuary Church", "https://www.psanctuary.org/",
+     "The church's official home on GitHub.",
+     "Service: looks after the church's GitHub home and web presence."),
+    ("psanctuary", "Psanctuary (community and Ethereal Offering)", "https://www.psanctuary.org/",
+     "The church's community side: the Ethereal Offering gratitude-token and DAO work.",
+     "Service: looks after this home; its web3 builds grew out of the maintainer's blockchain coursework."),
+    ("EntheoCommunity", "Entheo Community", "https://www.entheo.community/",
+     "A nationwide entheist fellowship and church, established 2023.",
+     "Member since December 2026; preparing its GitHub home as a member's gift (nothing published there yet)."),
+    ("MarketAthlete", "Market Athlete", "https://marketathlete.github.io/",
+     "The home of a futures trader, live streamer and trading coach.",
+     "A gift: set up and looks after its GitHub home and site."),
+    ("TMadeAlex", "TMade Alex", "https://tmadealex.github.io/",
+     "A futures trader, streamer and trading-community host.",
+     "A gift from his trading community: set up and looks after its GitHub home and site."),
+    ("RhebekahStar", "Rhebekah Star", "https://rhebekahstar.github.io/",
+     "A personal creative home on GitHub.",
+     "Site work: building its site."),
+    ("FindYourFeathers", "Find Your Feathers", "https://findyourfeathers.github.io/",
+     "A holistic healing practice.",
+     "A gift: set up and looks after its GitHub home and site."),
+    ("taylordwraps", "Taylor'd Wraps", "https://taylordwraps.com/",
+     "A vinyl wrap, print and branding shop in Warminster, PA.",
+     "A gift: set up and looks after its GitHub home and site work."),
+    ("WILSONSLAWNMAINTENANCE", "Wilson's Lawn Maintenance", "https://wilsonslawnmaintenance.github.io/",
+     "A family lawn-care business.",
+     "A gift: set up its GitHub home, site and AI-assistant work."),
+]
+
+# Fortuna, the maintainer's own trading desk, on the same list (Christopher, Dec 16, 2026).
+FORTUNA_LINKS = [
+    ("trading-assistant home", "https://drasticstatic.github.io/trading-assistant-public-preview/"),
+    ("public repo", "https://github.com/drasticstatic/trading-assistant-public-preview"),
+    ("Perps Terminal", "https://drasticstatic.github.io/trading-assistant-public-preview/data/progression/terminal/"),
+    ("FortunaVision", "https://drasticstatic.github.io/fortuna-vision-public-preview/"),
+]
+FORTUNA_WHAT = ("Fortuna, the maintainer's own AI trading desk: the futures trading journal, pre-market and post-market "
+                "reviews, accountability coaching and analysis behind the trading rows of this log.")
+
+
+def org_directory_md() -> str:
+    """The organisations served, one table row each, for the table-of-contents file."""
+    out = ["## Organizations served", "",
+           f"Twelve GitHub organizations, each its own line, and Fortuna, the maintainer's own trading desk. Their public "
+           f"repositories are scanned for the maintainer's commits like his own account (org-mates' commits never count).",
+           "", "| Organization | GitHub home | Website | What it is | Role |", "|---|---|---|---|---|"]
+    for login, name, site, what, role in ORG_DIRECTORY:
+        web = f"[{site.split('//', 1)[-1].rstrip('/')}]({site})" if site else "—"
+        out.append(f"| **{name}** | [github.com/{login}](https://github.com/{login}) | {web} | {what} | {role} |")
+    links = " · ".join(f"[{label}]({url})" for label, url in FORTUNA_LINKS)
+    out.append(f"| **Fortuna** (trading desk) | [github.com/drasticstatic](https://github.com/drasticstatic) | {links} "
+               f"| {FORTUNA_WHAT} | The maintainer's own work. |")
+    out.append("")
+    return "\n".join(out)
+
+
+def org_directory_html() -> str:
+    """The same list for the page, open by default: one line per organisation, linked to its GitHub home."""
+    e = _html_escape
+    items = []
+    for login, name, site, what, role in ORG_DIRECTORY:
+        web = (f' &middot; <a target="_blank" rel="noopener" href="{e(site)}">{e(site.split("//", 1)[-1].rstrip("/"))}</a>'
+               if site else "")
+        items.append(f'<li><a class="org-name" target="_blank" rel="noopener" href="https://github.com/{e(login)}">'
+                     f'{e(name)}</a> <span class="org-meta">github.com/{e(login)}{web}</span><br>'
+                     f'<span class="org-what">{e(what)}</span> <span class="org-role">{e(role)}</span></li>')
+    links = " &middot; ".join(f'<a target="_blank" rel="noopener" href="{e(u)}">{e(l)}</a>' for l, u in FORTUNA_LINKS)
+    items.append(f'<li><a class="org-name" target="_blank" rel="noopener" href="{e(FORTUNA_LINKS[0][1])}">Fortuna '
+                 f'(trading desk)</a> <span class="org-meta">{links}</span><br>'
+                 f'<span class="org-what">{e(FORTUNA_WHAT)}</span></li>')
+    return ('<details class="orgs" open><summary>Organizations served &middot; '
+            f'{len(ORG_DIRECTORY)} GitHub homes and Fortuna</summary><ul class="org-list">' + "".join(items) + "</ul></details>")
 
 # Public-preview publishing target. Cross-links in every generated markdown
 # resolve to GitHub blob URLs on this mirror (the privacy-preserving lane the
@@ -1215,6 +1308,9 @@ def render_log(weeks: list[Week], since: str, until: str,
     parts.append(
         f"- [public-preview homepage]({HOMEPAGE_URL})")
     parts.append("")
+    parts.append(org_directory_md())
+    parts.append("---")
+    parts.append("")
     journey = load_journey_context()
     if journey:
         parts.append(journey)
@@ -1401,6 +1497,17 @@ button.cta.expandall:hover { filter:brightness(1.12); background:#111c33; }
 .month:not([open]) > summary .cta.monthtoggle { display:none; }
 .deck { margin:14px auto 4px; max-width:46rem; color:var(--text);
   font-size:.9rem; line-height:1.6; }
+/* Organizations served: one line each, linked to its GitHub home (Dec 16, 2026). */
+.orgs { margin:14px auto 8px; max-width:46rem; text-align:left; background:var(--panel);
+  border:1px solid rgba(56,189,248,.22); border-radius:14px; padding:10px 16px; }
+.orgs > summary { font-weight:700; color:var(--accent); font-size:.92rem; }
+.org-list { list-style:none; margin:8px 0 2px; padding:0; }
+.org-list li { padding:7px 0; border-top:1px solid rgba(148,163,184,.16); font-size:.84rem; line-height:1.5; }
+.org-list a { color:var(--accent); }
+.org-list .org-name { font-weight:700; }
+.org-meta { color:var(--muted); font-size:.76rem; }
+.org-what { color:var(--text); }
+.org-role { color:var(--muted); }
 summary { cursor:pointer; list-style:none; }
 summary::-webkit-details-marker { display:none; }
 /* Month accordion: a single glass panel. ONE consistent translucent fill +
@@ -1845,6 +1952,8 @@ def render_html(weeks: list[Week], by_month_private: "dict[str, list[Week]]",
         '<p class="deck">Each entry traces to a verifiable push on GitHub.com; '
         "generated straight from the unadulterated commit record via python "
         "script &mdash; made available in the public repo</p>"
+        # One line per organisation served, with its GitHub home (Dec 16, 2026).
+        + org_directory_html()
         # Contributions heatmap sits above the category key so a reviewer sees
         # the year-at-a-glance grid before the color key + the monthly detail.
         + _contribution_heatmap_html(weeks, since, until)

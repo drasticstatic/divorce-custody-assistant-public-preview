@@ -1,7 +1,7 @@
 # Exhibit 4 — Private Work (Attested, Not Independently Verifiable)
 
-**Reporting period:** 2026-01-01 → 2026-11-24  
-**Total attested commits:** 493  
+**Reporting period:** 2026-01-01 → 2026-12-16  
+**Total attested commits:** 535  
 _Part of the full Exhibit 4 — [table of contents](https://github.com/drasticstatic/divorce-custody-assistant-public-preview/blob/main/vocational-compliance/exhibit-4-log.md) · interactive view: [exhibit-4.html](https://drasticstatic.github.io/divorce-custody-assistant-public-preview/vocational-compliance/exhibit-4.html) · [public-preview homepage](https://drasticstatic.github.io/divorce-custody-assistant-public-preview/)_
 
 This section exists because Exhibit 4's normal table can only ever see PUBLIC GitHub commit history — real work in a repo that is private by design (no public mirror) is otherwise invisible to it. Rows below name the real repo and use the SAME category rubric and message sanitization as the public table (see `privatewitness_scan.py` and `build_vocational_log.py`'s `classify()`/`sanitize_message()`), but each one carries a real **local** commit SHA instead of a github.com URL — a git-verifiable attestation the account owner can produce the underlying commit for on request, not a link a reader can independently follow the way a public row's link can. See `vocational-compliance/privatewitness-registry.json` for exactly which repos are in scope here and which were reviewed and excluded (and why).
@@ -378,6 +378,7 @@ This section exists because Exhibit 4's normal table can only ever see PUBLIC Gi
 | 2026-10-30 | Product Management | RPC failover, a stall alert, and a study clock that counts observed hours | **trading-bot_arbitrage_DAPPUv3_hardhat_UNI-CAKE**<br>`ba1e8b3` (local, not on github.com) | 4 hrs (Hours (product management / startup labor)) |
 | 2026-10-31 | Product Management | :memo: docs(fleet): pending-tasks archive and the pull-request rule | **Mystarch**<br>`6c702f6` (local, not on github.com) | 4 hrs (Hours (product management / startup labor)) |
 | 2026-10-31 | Product Management | Journal: 2026-10-31 — 5344 activity, 5002 analysis, 0 trade events, 4231 quoted candidates | **trading-bot_arbitrage_DAPPUv3_hardhat_UNI-CAKE**<br>`67a4cbd` (local, not on github.com) | 4 hrs (Hours (product management / startup labor)) |
+| 2026-10-31 | Product Management | Bump the npm_and_yarn group across 1 directory with 6 updates | **trading-bot_arbitrage_DAPPUv3_hardhat_UNI-CAKE**<br>`bfa39b5` (local, not on github.com) | 4 hrs (Hours (product management / startup labor)) |
 | 2026-10-31 | Product Management | :memo: docs([private project]): the round-three provisioning checklist (every step left for Christopher, verbatim from each package) | **trading-bot_arbitrage_DAPPUv3_hardhat_UNI-CAKE**<br>`3dd43a2` (local, not on github.com) | 4 hrs (Hours (product management / startup labor)) |
 | 2026-10-31 | Product Management | :lock: security(sync): the public twin's commit messages wear the costume too | **trading-bot_arbitrage_DAPPUv3_hardhat_UNI-CAKE**<br>`01cac50` (local, not on github.com) | 4 hrs (Hours (product management / startup labor)) |
 | 2026-10-31 | Product Management | :memo: docs(legend): say where the omitted names still appear | **trading-bot_arbitrage_DAPPUv3_hardhat_UNI-CAKE**<br>`382367f` (local, not on github.com) | 4 hrs (Hours (product management / startup labor)) |
@@ -638,6 +639,64 @@ This section exists because Exhibit 4's normal table can only ever see PUBLIC Gi
 |---|---|---|---|---|
 | 2026-11-23 | Product Management | Journal: 2026-11-22 — 6124 activity, 5604 analysis, 0 trade events, 4780 quoted candidates | **trading-bot_arbitrage_DAPPUv3_hardhat_UNI-CAKE**<br>`2b66dd7` (local, not on github.com) | 4 hrs (Hours (product management / startup labor)) |
 | 2026-11-24 | Product Management | Journal: 2026-11-23 — 7282 activity, 6498 analysis, 0 trade events, 5582 quoted candidates | **trading-bot_arbitrage_DAPPUv3_hardhat_UNI-CAKE**<br>`b784892` (local, not on github.com) | 4 hrs (Hours (product management / startup labor)) |
+| 2026-11-25 | Product Management | Journal: 2026-11-24 — 6711 activity, 6244 analysis, 0 trade events, 5322 quoted candidates | **trading-bot_arbitrage_DAPPUv3_hardhat_UNI-CAKE**<br>`d8f82ca` (local, not on github.com) | 4 hrs (Hours (product management / startup labor)) |
+| 2026-11-26 | Product Management | Journal: 2026-11-25 — 6717 activity, 6261 analysis, 0 trade events, 5346 quoted candidates | **trading-bot_arbitrage_DAPPUv3_hardhat_UNI-CAKE**<br>`7fec6db` (local, not on github.com) | 4 hrs (Hours (product management / startup labor)) |
+| 2026-11-27 | Product Management | Journal: 2026-11-26 — 6193 activity, 5749 analysis, 0 trade events, 4881 quoted candidates | **trading-bot_arbitrage_DAPPUv3_hardhat_UNI-CAKE**<br>`e2ec4ec` (local, not on github.com) | 4 hrs (Hours (product management / startup labor)) |
+| 2026-11-28 | Product Management | Journal: 2026-11-27 — 6304 activity, 5865 analysis, 0 trade events, 5005 quoted candidates | **trading-bot_arbitrage_DAPPUv3_hardhat_UNI-CAKE**<br>`8abd61d` (local, not on github.com) | 4 hrs (Hours (product management / startup labor)) |
+| 2026-11-29 | Product Management | :memo: docs([private project]): the Dependabot sweeps are Mystarch's from the next one on | **Mystarch**<br>`c5acd2a` (local, not on github.com) | 4 hrs (Hours (product management / startup labor)) |
+| 2026-11-29 | Audit / Education | :memo: docs(specs): a front page for the shelf, linking the vault's and Argus's spec folders | **Mystarch**<br>`9567e96` (local, not on github.com) | 3 hrs (Hours (professional performance review)) |
+| 2026-11-29 | Retraining Milestone | :arrow_up: build(deps): hardhat-toolbox 6.1.2 (the hh2 line) and hardhat 2.30.0, in place of #2 | **trading-bot_arbitrage_DAPPUv3_hardhat_UNI-CAKE**<br>`fe218f8` (local, not on github.com) | 4 hrs (Hours (vocational schooling / curriculum)) |
+| 2026-11-29 | Product Management | Merge pull request #36 from drasticstatic/dependabot/npm_and_yarn/minor-and-patch-b596464228 | **trading-bot_arbitrage_DAPPUv3_hardhat_UNI-CAKE**<br>`d753a65` (local, not on github.com) | 4 hrs (Hours (product management / startup labor)) |
+| 2026-11-29 | Product Management | Journal: 2026-11-28 — 6340 activity, 5892 analysis, 0 trade events, 5186 quoted candidates | **trading-bot_arbitrage_DAPPUv3_hardhat_UNI-CAKE**<br>`1880311` (local, not on github.com) | 4 hrs (Hours (product management / startup labor)) |
+
+## December 2026
+
+### Week of 2026-11-30 → 2026-12-06
+
+| Date | Category | Activity / Description | Attestation (repo — local commit SHA) | Equivalence |
+|---|---|---|---|---|
+| 2026-11-30 | Product Management | :memo: docs([private project]): Nov 30 addendum to the Dependabot handoff, what round three adds | **Mystarch**<br>`d890fce` (local, not on github.com) | 4 hrs (Hours (product management / startup labor)) |
+| 2026-11-30 | Product Management | Merge pull request #41 from drasticstatic/alfred/edge-wider-net-2026-11-30 | **trading-bot_arbitrage_DAPPUv3_hardhat_UNI-CAKE**<br>`743bf6e` (local, not on github.com) | 4 hrs (Hours (product management / startup labor)) |
+| 2026-11-30 | Retraining Milestone | Merge pull request #40 from drasticstatic/alfred/hardhat-toolbox-hh2-2026-11-29 | **trading-bot_arbitrage_DAPPUv3_hardhat_UNI-CAKE**<br>`466d8aa` (local, not on github.com) | 4 hrs (Hours (vocational schooling / curriculum)) |
+| 2026-11-30 | Product Management | :memo: docs([private project]): the wider net, its RPC arithmetic and what waits on a decision | **trading-bot_arbitrage_DAPPUv3_hardhat_UNI-CAKE**<br>`f39cff0` (local, not on github.com) | 4 hrs (Hours (product management / startup labor)) |
+| 2026-11-30 | Beta-Testing & Calibration | :wrench: config(edge): watch five more pairs that have two executable venues | **trading-bot_arbitrage_DAPPUv3_hardhat_UNI-CAKE**<br>`8bed2f0` (local, not on github.com) | 5 hrs (Hours (product development / startup labor)) |
+| 2026-11-30 | Retraining Milestone | :lock: security(deps): #39's real fixes on the Hardhat 2 line (express 4.22.3 tree, brace-expansion, serialize-javascript) | **trading-bot_arbitrage_DAPPUv3_hardhat_UNI-CAKE**<br>`75c4340` (local, not on github.com) | 4 hrs (Hours (vocational schooling / curriculum)) |
+| 2026-11-30 | Product Management | Merge pull request #33 from drasticstatic/dependabot/npm_and_yarn/boiler-plates/flashloan-masterclass-leverage-2026_02-19/npm_and_yarn-0e234a2686 | **trading-bot_arbitrage_DAPPUv3_hardhat_UNI-CAKE**<br>`c85919c` (local, not on github.com) | 4 hrs (Hours (product management / startup labor)) |
+| 2026-11-30 | Retraining Milestone | Merge main into alfred/hardhat-toolbox-hh2-2026-11-29: big.js 7.0.1 and dotenv 18.0.10 (#38, #37) | **trading-bot_arbitrage_DAPPUv3_hardhat_UNI-CAKE**<br>`28a5a93` (local, not on github.com) | 4 hrs (Hours (vocational schooling / curriculum)) |
+| 2026-11-30 | Product Management | Merge pull request #37 from drasticstatic/dependabot/npm_and_yarn/dotenv-18.0.9 | **trading-bot_arbitrage_DAPPUv3_hardhat_UNI-CAKE**<br>`3f6fe7a` (local, not on github.com) | 4 hrs (Hours (product management / startup labor)) |
+| 2026-11-30 | Product Management | Merge pull request #38 from drasticstatic/dependabot/npm_and_yarn/big.js-7.0.1 | **trading-bot_arbitrage_DAPPUv3_hardhat_UNI-CAKE**<br>`e88c8ba` (local, not on github.com) | 4 hrs (Hours (product management / startup labor)) |
+| 2026-11-30 | Product Management | Journal: 2026-11-29 — 4796 activity, 4379 analysis, 0 trade events, 3661 quoted candidates | **trading-bot_arbitrage_DAPPUv3_hardhat_UNI-CAKE**<br>`b2820fc` (local, not on github.com) | 4 hrs (Hours (product management / startup labor)) |
+| 2026-11-30 | Product Management | build(deps): Bump dotenv from 17.4.2 to 18.0.10 | **trading-bot_arbitrage_DAPPUv3_hardhat_UNI-CAKE**<br>`3407a27` (local, not on github.com) | 4 hrs (Hours (product management / startup labor)) |
+| 2026-11-30 | Product Management | build(deps): Bump big.js from 6.2.2 to 7.0.1 | **trading-bot_arbitrage_DAPPUv3_hardhat_UNI-CAKE**<br>`62d3e7a` (local, not on github.com) | 4 hrs (Hours (product management / startup labor)) |
+| 2026-11-30 | Product Management | build(deps): Bump the minor-and-patch group across 1 directory with 2 updates | **trading-bot_arbitrage_DAPPUv3_hardhat_UNI-CAKE**<br>`8698e63` (local, not on github.com) | 4 hrs (Hours (product management / startup labor)) |
+| 2026-12-01 | Product Management | Journal: 2026-11-30 — 6318 activity, 5836 analysis, 0 trade events, 4887 quoted candidates | **trading-bot_arbitrage_DAPPUv3_hardhat_UNI-CAKE**<br>`38edac2` (local, not on github.com) | 4 hrs (Hours (product management / startup labor)) |
+| 2026-12-02 | Product Management | Journal: 2026-12-01 — 6409 activity, 5963 analysis, 0 trade events, 4885 quoted candidates | **trading-bot_arbitrage_DAPPUv3_hardhat_UNI-CAKE**<br>`c5a85c8` (local, not on github.com) | 4 hrs (Hours (product management / startup labor)) |
+| 2026-12-03 | Product Management | Journal: 2026-12-02 — 6329 activity, 5867 analysis, 0 trade events, 4819 quoted candidates | **trading-bot_arbitrage_DAPPUv3_hardhat_UNI-CAKE**<br>`6f9ae84` (local, not on github.com) | 4 hrs (Hours (product management / startup labor)) |
+| 2026-12-04 | Product Management | Journal: 2026-12-03 — 9503 activity, 7995 analysis, 0 trade events, 6806 quoted candidates | **trading-bot_arbitrage_DAPPUv3_hardhat_UNI-CAKE**<br>`61ab2cb` (local, not on github.com) | 4 hrs (Hours (product management / startup labor)) |
+| 2026-12-05 | Product Management | Journal: 2026-12-04 — 8437 activity, 7869 analysis, 0 trade events, 6784 quoted candidates | **trading-bot_arbitrage_DAPPUv3_hardhat_UNI-CAKE**<br>`0416440` (local, not on github.com) | 4 hrs (Hours (product management / startup labor)) |
+| 2026-12-06 | Product Management | Journal: 2026-12-05 — 9007 activity, 8040 analysis, 0 trade events, 7204 quoted candidates | **trading-bot_arbitrage_DAPPUv3_hardhat_UNI-CAKE**<br>`8b5f74b` (local, not on github.com) | 4 hrs (Hours (product management / startup labor)) |
+
+### Week of 2026-12-07 → 2026-12-13
+
+| Date | Category | Activity / Description | Attestation (repo — local commit SHA) | Equivalence |
+|---|---|---|---|---|
+| 2026-12-07 | Product Management | Journal: 2026-12-06 — 8376 activity, 7418 analysis, 0 trade events, 6367 quoted candidates | **trading-bot_arbitrage_DAPPUv3_hardhat_UNI-CAKE**<br>`644b248` (local, not on github.com) | 4 hrs (Hours (product management / startup labor)) |
+| 2026-12-08 | Code Deployment | :sparkles: feat(logo): a placeholder mark for the foot of printed pages | **trading-bot_arbitrage_DAPPUv3_hardhat_UNI-CAKE**<br>`1856788` (local, not on github.com) | 6 hrs (Hours (technical portfolio build)) |
+| 2026-12-08 | Product Management | Journal: 2026-12-07 — 7949 activity, 7458 analysis, 0 trade events, 6576 quoted candidates | **trading-bot_arbitrage_DAPPUv3_hardhat_UNI-CAKE**<br>`d041bfc` (local, not on github.com) | 4 hrs (Hours (product management / startup labor)) |
+| 2026-12-09 | Product Management | Journal: 2026-12-08 — 7543 activity, 7081 analysis, 0 trade events, 6223 quoted candidates | **trading-bot_arbitrage_DAPPUv3_hardhat_UNI-CAKE**<br>`134ea33` (local, not on github.com) | 4 hrs (Hours (product management / startup labor)) |
+| 2026-12-10 | Product Management | Journal: 2026-12-09 — 7818 activity, 7348 analysis, 0 trade events, 6452 quoted candidates | **trading-bot_arbitrage_DAPPUv3_hardhat_UNI-CAKE**<br>`c0ff6b8` (local, not on github.com) | 4 hrs (Hours (product management / startup labor)) |
+| 2026-12-11 | Product Management | Journal: 2026-12-10 — 7194 activity, 6735 analysis, 0 trade events, 5875 quoted candidates | **trading-bot_arbitrage_DAPPUv3_hardhat_UNI-CAKE**<br>`2260010` (local, not on github.com) | 4 hrs (Hours (product management / startup labor)) |
+| 2026-12-12 | Product Management | Journal: 2026-12-11 — 7413 activity, 6935 analysis, 0 trade events, 6103 quoted candidates | **trading-bot_arbitrage_DAPPUv3_hardhat_UNI-CAKE**<br>`64a4670` (local, not on github.com) | 4 hrs (Hours (product management / startup labor)) |
+| 2026-12-12 | Product Management | Merge pull request #48 from drasticstatic/alfred/a-clear-mark | **trading-bot_arbitrage_DAPPUv3_hardhat_UNI-CAKE**<br>`bc64df5` (local, not on github.com) | 4 hrs (Hours (product management / startup labor)) |
+| 2026-12-13 | Product Management | Journal: 2026-12-12 — 6783 activity, 6327 analysis, 0 trade events, 5562 quoted candidates | **trading-bot_arbitrage_DAPPUv3_hardhat_UNI-CAKE**<br>`b12e937` (local, not on github.com) | 4 hrs (Hours (product management / startup labor)) |
+
+### Week of 2026-12-14 → 2026-12-20
+
+| Date | Category | Activity / Description | Attestation (repo — local commit SHA) | Equivalence |
+|---|---|---|---|---|
+| 2026-12-14 | Product Management | Journal: 2026-12-13 — 7101 activity, 6649 analysis, 0 trade events, 5801 quoted candidates | **trading-bot_arbitrage_DAPPUv3_hardhat_UNI-CAKE**<br>`7a7a874` (local, not on github.com) | 4 hrs (Hours (product management / startup labor)) |
+| 2026-12-15 | Product Management | Journal: 2026-12-14 — 6993 activity, 6505 analysis, 0 trade events, 5645 quoted candidates | **trading-bot_arbitrage_DAPPUv3_hardhat_UNI-CAKE**<br>`760823c` (local, not on github.com) | 4 hrs (Hours (product management / startup labor)) |
+| 2026-12-16 | Product Management | Journal: 2026-12-15 — 7341 activity, 6887 analysis, 0 trade events, 6046 quoted candidates | **trading-bot_arbitrage_DAPPUv3_hardhat_UNI-CAKE**<br>`a9f55aa` (local, not on github.com) | 4 hrs (Hours (product management / startup labor)) |
 
 ---
 

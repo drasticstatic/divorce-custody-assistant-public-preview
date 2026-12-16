@@ -1,11 +1,11 @@
 # Exhibit 4 — Vocational Status & Tech Work-Search Log
 
 **Maintainer:** drasticstatic  
-**Reporting period:** 2026-01-01 → 2026-11-24  
-**Generated:** 2026-11-24 (regenerable via `vocational-compliance/build_vocational_log.py`)  
-**Public commits attributed in range:** 3382  
-**Active development weeks:** 44 / 48  
-**Aggregate equivalence:** 15047 product development hours · 140 job-search actions  
+**Reporting period:** 2026-01-01 → 2026-12-16  
+**Generated:** 2026-12-16 (regenerable via `vocational-compliance/build_vocational_log.py`)  
+**Public commits attributed in range:** 5500  
+**Active development weeks:** 47 / 51  
+**Aggregate equivalence:** 24012 product development hours · 144 job-search actions  
 
 ---
 
@@ -22,6 +22,28 @@ This file is the **table of contents** index. The dated weekly detail lives in o
 - [`exhibit-4-log-private-work.md`](https://github.com/drasticstatic/divorce-custody-assistant-public-preview/blob/main/vocational-compliance/exhibit-4-log-private-work.md) — Private Work: attested-only activity in repos with no public mirror, kept as its own section since those rows can't carry a resolvable link
 - [exhibit-4.html](https://drasticstatic.github.io/divorce-custody-assistant-public-preview/vocational-compliance/exhibit-4.html) — interactive accordion view (live on GitHub Pages)
 - [public-preview homepage](https://drasticstatic.github.io/divorce-custody-assistant-public-preview/)
+
+## Organizations served
+
+Twelve GitHub organizations, each its own line, and Fortuna, the maintainer's own trading desk. Their public repositories are scanned for the maintainer's commits like his own account (org-mates' commits never count).
+
+| Organization | GitHub home | Website | What it is | Role |
+|---|---|---|---|---|
+| **Octagon Religious Research Group (O-R-G)** | [github.com/Octagon-Religious-Research-Group-ORG](https://github.com/Octagon-Religious-Research-Group-ORG) | [orgspirituality.org](https://orgspirituality.org/) | A religious research group and its network of spirituality centers. | Owns and runs its GitHub home, builds and maintains its websites, and built X.A.N.D.E.R., its Discord research assistant. Further proposals are with the group for review. |
+| **The Holy Earth Foundation (THEF)** | [github.com/theholyearthfoundation](https://github.com/theholyearthfoundation) | [www.iamoneself.com](https://www.iamoneself.com/) | A nonprofit foundation: the I Am One Self retreat portal and a visionary artist's site. | Website administration and systems work on both sites and the foundation's workspace. |
+| **Psychedelics in Recovery® (PIR)** | [github.com/psychedelicsinrecovery](https://github.com/psychedelicsinrecovery) | [www.psychedelicsinrecovery.org](https://www.psychedelicsinrecovery.org/) | A twelve-step recovery fellowship and 501(c)(3) nonprofit. | Volunteer webmaster and Literature Committee chair; built the De Vine News submission hub and the A.L.E.X. Discord helper. |
+| **Psanctuary Church** | [github.com/psanctuarychurch](https://github.com/psanctuarychurch) | [www.psanctuary.org](https://www.psanctuary.org/) | The church's official home on GitHub. | Service: looks after the church's GitHub home and web presence. |
+| **Psanctuary (community and Ethereal Offering)** | [github.com/psanctuary](https://github.com/psanctuary) | [www.psanctuary.org](https://www.psanctuary.org/) | The church's community side: the Ethereal Offering gratitude-token and DAO work. | Service: looks after this home; its web3 builds grew out of the maintainer's blockchain coursework. |
+| **Entheo Community** | [github.com/EntheoCommunity](https://github.com/EntheoCommunity) | [www.entheo.community](https://www.entheo.community/) | A nationwide entheist fellowship and church, established 2023. | Member since December 2026; preparing its GitHub home as a member's gift (nothing published there yet). |
+| **Market Athlete** | [github.com/MarketAthlete](https://github.com/MarketAthlete) | [marketathlete.github.io](https://marketathlete.github.io/) | The home of a futures trader, live streamer and trading coach. | A gift: set up and looks after its GitHub home and site. |
+| **TMade Alex** | [github.com/TMadeAlex](https://github.com/TMadeAlex) | [tmadealex.github.io](https://tmadealex.github.io/) | A futures trader, streamer and trading-community host. | A gift from his trading community: set up and looks after its GitHub home and site. |
+| **Rhebekah Star** | [github.com/RhebekahStar](https://github.com/RhebekahStar) | [rhebekahstar.github.io](https://rhebekahstar.github.io/) | A personal creative home on GitHub. | Site work: building its site. |
+| **Find Your Feathers** | [github.com/FindYourFeathers](https://github.com/FindYourFeathers) | [findyourfeathers.github.io](https://findyourfeathers.github.io/) | A holistic healing practice. | A gift: set up and looks after its GitHub home and site. |
+| **Taylor'd Wraps** | [github.com/taylordwraps](https://github.com/taylordwraps) | [taylordwraps.com](https://taylordwraps.com/) | A vinyl wrap, print and branding shop in Warminster, PA. | A gift: set up and looks after its GitHub home and site work. |
+| **Wilson's Lawn Maintenance** | [github.com/WILSONSLAWNMAINTENANCE](https://github.com/WILSONSLAWNMAINTENANCE) | [wilsonslawnmaintenance.github.io](https://wilsonslawnmaintenance.github.io/) | A family lawn-care business. | A gift: set up its GitHub home, site and AI-assistant work. |
+| **Fortuna** (trading desk) | [github.com/drasticstatic](https://github.com/drasticstatic) | [trading-assistant home](https://drasticstatic.github.io/trading-assistant-public-preview/) · [public repo](https://github.com/drasticstatic/trading-assistant-public-preview) · [Perps Terminal](https://drasticstatic.github.io/trading-assistant-public-preview/data/progression/terminal/) · [FortunaVision](https://drasticstatic.github.io/fortuna-vision-public-preview/) | Fortuna, the maintainer's own AI trading desk: the futures trading journal, pre-market and post-market reviews, accountability coaching and analysis behind the trading rows of this log. | The maintainer's own work. |
+
+---
 
 ## The journey behind this record (brief, pre-2026)
 
@@ -211,7 +233,8 @@ verified evidence rather than a placeholder frame.
 | August 2026 | [`exhibit-4-log-2026-08.md`](https://github.com/drasticstatic/divorce-custody-assistant-public-preview/blob/main/vocational-compliance/exhibit-4-log-2026-08.md) | [exhibit-4.html#2026-08](https://drasticstatic.github.io/divorce-custody-assistant-public-preview/vocational-compliance/exhibit-4.html#2026-08) | 152 | 691 | 32 |
 | September 2026 | [`exhibit-4-log-2026-09.md`](https://github.com/drasticstatic/divorce-custody-assistant-public-preview/blob/main/vocational-compliance/exhibit-4-log-2026-09.md) | [exhibit-4.html#2026-09](https://drasticstatic.github.io/divorce-custody-assistant-public-preview/vocational-compliance/exhibit-4.html#2026-09) | 675 | 3069 | 40 |
 | October 2026 | [`exhibit-4-log-2026-10.md`](https://github.com/drasticstatic/divorce-custody-assistant-public-preview/blob/main/vocational-compliance/exhibit-4-log-2026-10.md) | [exhibit-4.html#2026-10](https://drasticstatic.github.io/divorce-custody-assistant-public-preview/vocational-compliance/exhibit-4.html#2026-10) | 1014 | 4444 | 18 |
-| November 2026 | [`exhibit-4-log-2026-11.md`](https://github.com/drasticstatic/divorce-custody-assistant-public-preview/blob/main/vocational-compliance/exhibit-4-log-2026-11.md) | [exhibit-4.html#2026-11](https://drasticstatic.github.io/divorce-custody-assistant-public-preview/vocational-compliance/exhibit-4.html#2026-11) | 505 | 2205 | 22 |
+| November 2026 | [`exhibit-4-log-2026-11.md`](https://github.com/drasticstatic/divorce-custody-assistant-public-preview/blob/main/vocational-compliance/exhibit-4-log-2026-11.md) | [exhibit-4.html#2026-11](https://drasticstatic.github.io/divorce-custody-assistant-public-preview/vocational-compliance/exhibit-4.html#2026-11) | 1395 | 5854 | 22 |
+| December 2026 | [`exhibit-4-log-2026-12.md`](https://github.com/drasticstatic/divorce-custody-assistant-public-preview/blob/main/vocational-compliance/exhibit-4-log-2026-12.md) | [exhibit-4.html#2026-12](https://drasticstatic.github.io/divorce-custody-assistant-public-preview/vocational-compliance/exhibit-4.html#2026-12) | 1228 | 5316 | 4 |
 
 ---
 
