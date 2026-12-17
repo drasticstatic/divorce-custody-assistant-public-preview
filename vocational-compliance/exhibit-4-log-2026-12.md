@@ -4,7 +4,7 @@ _Part of the full Exhibit 4 — [table of contents](https://github.com/drasticst
  · [public-preview homepage](https://drasticstatic.github.io/divorce-custody-assistant-public-preview/)_
 
 **Reporting month:** December 2026  
-**Commits this month:** 1228 · **Hours-equiv:** 5316 · **Actions-equiv:** 4
+**Commits this month:** 1229 · **Hours-equiv:** 5322 · **Actions-equiv:** 4
 
 ---
 
@@ -1160,7 +1160,7 @@ _Commits this week:_ 591 · _Hours-equiv:_ 2588 · _Actions-equiv:_ 4
 
 **Compliance target (context):** 8 attributable actions/week
 
-_Commits this week:_ 106 · _Hours-equiv:_ 456 · _Actions-equiv:_ 0
+_Commits this week:_ 107 · _Hours-equiv:_ 462 · _Actions-equiv:_ 0
 
 ### Weekly Vocational Activity & Work-Search & Effort Report
 
@@ -1272,6 +1272,7 @@ _Commits this week:_ 106 · _Hours-equiv:_ 456 · _Actions-equiv:_ 0
 | 2026-12-15 | Product Management | 🌿 rehearsal: build [redacted] | **david-amaringo-publish-preview**<br>https://github.com/theholyearthfoundation/david-amaringo-publish-preview/commit/1066eec1edd8fcec1ee1109c100a54e6c97c772d | 4 hrs (Hours (product management / startup labor)) |
 | 2026-12-15 | Product Management | 🌿 rehearsal: build [redacted] | **iamoneself-retreats-publish-preview**<br>https://github.com/theholyearthfoundation/iamoneself-retreats-publish-preview/commit/c32dfa69c64c6f1a167c85c2ad61d8ab75757bd9 | 4 hrs (Hours (product management / startup labor)) |
 | 2026-12-16 | Code Deployment | :memo: docs(arb): monitoring pages 2026-12-13 2026-12-14 (2026-12-15) | **monitoring-outputs-thef-public**<br>https://github.com/drasticstatic/monitoring-outputs-thef-public/commit/d38e915e0a85d244368047d896761aece25b2171 | 6 hrs (Hours (technical portfolio build)) |
+| 2026-12-17 | Code Deployment | :memo: docs(arb): monitoring pages 2026-12-14 2026-12-15 (2026-12-16) | **monitoring-outputs-thef-public**<br>https://github.com/drasticstatic/monitoring-outputs-thef-public/commit/8386a0fcfd379cea65d00bb71199a9672c31c117 | 6 hrs (Hours (technical portfolio build)) |
 
 ---
 

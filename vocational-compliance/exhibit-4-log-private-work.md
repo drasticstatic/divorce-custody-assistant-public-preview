@@ -1,7 +1,7 @@
 # Exhibit 4 — Private Work (Attested, Not Independently Verifiable)
 
-**Reporting period:** 2026-01-01 → 2026-12-16  
-**Total attested commits:** 535  
+**Reporting period:** 2026-01-01 → 2026-12-17  
+**Total attested commits:** 536  
 _Part of the full Exhibit 4 — [table of contents](https://github.com/drasticstatic/divorce-custody-assistant-public-preview/blob/main/vocational-compliance/exhibit-4-log.md) · interactive view: [exhibit-4.html](https://drasticstatic.github.io/divorce-custody-assistant-public-preview/vocational-compliance/exhibit-4.html) · [public-preview homepage](https://drasticstatic.github.io/divorce-custody-assistant-public-preview/)_
 
 This section exists because Exhibit 4's normal table can only ever see PUBLIC GitHub commit history — real work in a repo that is private by design (no public mirror) is otherwise invisible to it. Rows below name the real repo and use the SAME category rubric and message sanitization as the public table (see `privatewitness_scan.py` and `build_vocational_log.py`'s `classify()`/`sanitize_message()`), but each one carries a real **local** commit SHA instead of a github.com URL — a git-verifiable attestation the account owner can produce the underlying commit for on request, not a link a reader can independently follow the way a public row's link can. See `vocational-compliance/privatewitness-registry.json` for exactly which repos are in scope here and which were reviewed and excluded (and why).
@@ -697,6 +697,7 @@ This section exists because Exhibit 4's normal table can only ever see PUBLIC Gi
 | 2026-12-14 | Product Management | Journal: 2026-12-13 — 7101 activity, 6649 analysis, 0 trade events, 5801 quoted candidates | **trading-bot_arbitrage_DAPPUv3_hardhat_UNI-CAKE**<br>`7a7a874` (local, not on github.com) | 4 hrs (Hours (product management / startup labor)) |
 | 2026-12-15 | Product Management | Journal: 2026-12-14 — 6993 activity, 6505 analysis, 0 trade events, 5645 quoted candidates | **trading-bot_arbitrage_DAPPUv3_hardhat_UNI-CAKE**<br>`760823c` (local, not on github.com) | 4 hrs (Hours (product management / startup labor)) |
 | 2026-12-16 | Product Management | Journal: 2026-12-15 — 7341 activity, 6887 analysis, 0 trade events, 6046 quoted candidates | **trading-bot_arbitrage_DAPPUv3_hardhat_UNI-CAKE**<br>`a9f55aa` (local, not on github.com) | 4 hrs (Hours (product management / startup labor)) |
+| 2026-12-17 | Product Management | Journal: 2026-12-16 — 7181 activity, 6724 analysis, 0 trade events, 5852 quoted candidates | **trading-bot_arbitrage_DAPPUv3_hardhat_UNI-CAKE**<br>`7d7b272` (local, not on github.com) | 4 hrs (Hours (product management / startup labor)) |
 
 ---
 

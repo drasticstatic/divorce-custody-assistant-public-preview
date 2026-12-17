@@ -101,11 +101,14 @@ KNOWN_ORGS = [
     "EntheoCommunity",
 ]
 
-# The organisations the maintainer builds for, each on its own line of the exhibit with a link to its GitHub home
-# (Christopher, Dec 16, 2026: "all 12 gh orgs on separate line items and spoken to in description with hyperlinks to
-# all their gh homes ... same with Fortuna"). What each one is comes from its own public GitHub profile; the role is
-# stated plainly. This list is public: no money, no private names, no party names. One tuple per organisation:
-# (GitHub login, display name, website or "", what it is, the maintainer's role).
+# The organisations the maintainer builds for, each with a link to its GitHub home (Christopher, Dec 16, 2026: "all 12
+# gh orgs on separate line items and spoken to in description with hyperlinks to all their gh homes ... same with
+# Fortuna"). On the page they sit as one row of small buttons, each opening a window with the description and buttons
+# to its GitHub home, its entry portal, the sites built for it and its own website (Christopher, Dec 17, 2026: "a much
+# smaller vertical footprint with a modal for each organization"). What each one is comes from its own public GitHub
+# profile; the role is stated plainly, ordination included as part of the journey (Christopher, Dec 17, 2026: "now
+# that its not front and center let's speak to it"). This list is public: no money, no private names, no party names.
+# One tuple per organisation: (GitHub login, display name, website or "", what it is, the maintainer's role).
 ORG_DIRECTORY = [
     ("Octagon-Religious-Research-Group-ORG", "Octagon Religious Research Group (O-R-G)", "https://orgspirituality.org/",
      "A religious research group and its network of spirituality centers.",
@@ -114,19 +117,22 @@ ORG_DIRECTORY = [
     ("theholyearthfoundation", "The Holy Earth Foundation (THEF)", "https://www.iamoneself.com/",
      "A nonprofit foundation: the I Am One Self retreat portal and a visionary artist's site.",
      "Website administration and systems work on both sites and the foundation's workspace."),
-    ("psychedelicsinrecovery", "Psychedelics in Recovery\u00ae (PIR)", "https://www.psychedelicsinrecovery.org/",
+    ("psychedelicsinrecovery", "Psychedelics in Recovery® (PIR)", "https://www.psychedelicsinrecovery.org/",
      "A twelve-step recovery fellowship and 501(c)(3) nonprofit.",
      "Volunteer webmaster and Literature Committee chair; built the De Vine News submission hub and the A.L.E.X. "
      "Discord helper."),
     ("psanctuarychurch", "Psanctuary Church", "https://www.psanctuary.org/",
      "The church's official home on GitHub.",
-     "Service: looks after the church's GitHub home and web presence."),
+     "An ordained minister of the church: ordained through its MySelf Minister program in March 2024 and its Friends "
+     "and Family Minister program in June 2024. Service: looks after the church's GitHub home and web presence."),
     ("psanctuary", "Psanctuary (community and Ethereal Offering)", "https://www.psanctuary.org/",
      "The church's community side: the Ethereal Offering gratitude-token and DAO work.",
-     "Service: looks after this home; its web3 builds grew out of the maintainer's blockchain coursework."),
+     "Service, as one of the church's ministers: looks after this home; its web3 builds grew out of the maintainer's "
+     "blockchain coursework."),
     ("EntheoCommunity", "Entheo Community", "https://www.entheo.community/",
      "A nationwide entheist fellowship and church, established 2023.",
-     "Member since December 2026; preparing its GitHub home as a member's gift (nothing published there yet)."),
+     "Joined in December 2026 and was ordained a Sacrament Minister on December 14, 2026. Preparing its GitHub home "
+     "as a member's gift (nothing published there yet)."),
     ("MarketAthlete", "Market Athlete", "https://marketathlete.github.io/",
      "The home of a futures trader, live streamer and trading coach.",
      "A gift: set up and looks after its GitHub home and site."),
@@ -147,6 +153,87 @@ ORG_DIRECTORY = [
      "A gift: set up its GitHub home, site and AI-assistant work."),
 ]
 
+# Where each organisation lives, for its window on the page. Every address was opened on Dec 17, 2026 and answered
+# (HTTP 200), except Entheo Community's portal, which is not published yet. "short" is the button's label; "portal" is
+# the organisation's own entry page on GitHub Pages; "built" are the sites the maintainer built for it, in its own
+# GitHub home or in his lab; "own" are its websites beyond GitHub.
+def _org_pages(host: str, *pairs: "tuple[str, str]") -> "list[tuple[str, str]]":
+    return [(label, f"https://{host}.github.io/{repo}/") for label, repo in pairs]
+
+_LAB = "https://drasticstatic.github.io"
+ORG_SITES = {
+    "Octagon-Religious-Research-Group-ORG": {
+        "short": "O-R-G", "portal": "https://octagon-religious-research-group-org.github.io/",
+        "built": _org_pages("octagon-religious-research-group-org", ("AstroLog", "changelog-astro-public"),
+                            ("Reading room", "reading-room-public"),
+                            ("Procedures", "ops-standard-operating-procedures-public"), ("Legal shelf", "legal-public"),
+                            ("X.A.N.D.E.R. desk", "xander-desk-public"), ("Catalyst desk", "catalyst-desk-public"))
+        + [("O-R-G lab", f"{_LAB}/O-R-G-astro-public/"), ("O-R-G dApp preview", f"{_LAB}/O-R-G-dapp-public-preview/")],
+        "own": [("orgspirituality.org", "https://orgspirituality.org/")]},
+    "theholyearthfoundation": {
+        "short": "THEF", "portal": "https://theholyearthfoundation.github.io/",
+        "built": [("I Am One Self retreats", "https://retreats.iamoneself.com/"),
+                  ("David Amaringo's art", "https://david.iamoneself.com/")]
+        + _org_pages("theholyearthfoundation", ("AstroLog", "changelog-astro-public"), ("Reading room", "reading-room-public"),
+                     ("Procedures", "ops-standard-operating-procedures-public"), ("Legal shelf", "legal-public")),
+        "own": [("iamoneself.com", "https://www.iamoneself.com/")]},
+    "psychedelicsinrecovery": {
+        "short": "PIR®", "portal": "https://psychedelicsinrecovery.github.io/",
+        "built": _org_pages("psychedelicsinrecovery", ("Convention site", "convention-astro"),
+                            ("AstroLog", "changelog-astro-public"), ("Literature Committee", "literature-committee-public"),
+                            ("Tech Committee", "tech-committee-public"), ("Public Relations", "public-relations-public"),
+                            ("A.L.E.X. desk", "alex-desk-public"), ("LitCom desk", "litcom-desk-public"),
+                            ("TechCom desk", "techcom-desk-public"), ("GitHub desk", "github-desk-public"),
+                            ("PR desk", "pr-desk-public"), ("Catalyst desk", "catalyst-desk-public"))
+        + [("De Vine News hub (lab)", f"{_LAB}/pir-devine-news-public/dashboard")],
+        "own": [("psychedelicsinrecovery.org", "https://www.psychedelicsinrecovery.org/")]},
+    "psanctuarychurch": {
+        "short": "Psanctuary Church", "portal": "https://psanctuarychurch.github.io/",
+        "built": _org_pages("psanctuarychurch", ("AstroLog", "changelog-astro-public"), ("Reading room", "reading-room-public"),
+                            ("Procedures", "ops-standard-operating-procedures-public"), ("Legal shelf", "legal-public")),
+        "own": [("psanctuary.org", "https://www.psanctuary.org/")]},
+    "psanctuary": {
+        "short": "Psanctuary", "portal": "https://psanctuary.github.io/",
+        "built": _org_pages("psanctuary", ("AstroLog", "changelog-astro-public"), ("Reading room", "reading-room-public"),
+                            ("Procedures", "ops-standard-operating-procedures-public"), ("Legal shelf", "legal-public")),
+        "own": [("psanctuary.org", "https://www.psanctuary.org/")]},
+    "EntheoCommunity": {
+        "short": "Entheo Community", "portal": "",
+        "built": [],
+        "own": [("entheo.community", "https://www.entheo.community/")]},
+    "MarketAthlete": {
+        "short": "Market Athlete", "portal": "https://marketathlete.github.io/",
+        "built": _org_pages("marketathlete", ("AstroLog", "changelog-astro-public"), ("Reading room", "reading-room-public")),
+        "own": []},
+    "TMadeAlex": {
+        "short": "TMade Alex", "portal": "https://tmadealex.github.io/",
+        "built": _org_pages("tmadealex", ("AstroLog", "changelog-astro-public"), ("Reading room", "reading-room-public")),
+        "own": []},
+    "RhebekahStar": {
+        "short": "Rhebekah Star", "portal": "https://rhebekahstar.github.io/",
+        "built": _org_pages("rhebekahstar", ("AstroLog", "changelog-astro-public"), ("Reading room", "reading-room-public"))
+        + [("Site preview (lab)", f"{_LAB}/rhebekahstar-preview/")],
+        "own": []},
+    "FindYourFeathers": {
+        "short": "Find Your Feathers", "portal": "https://findyourfeathers.github.io/",
+        "built": _org_pages("findyourfeathers", ("AstroLog", "changelog-astro-public"), ("Reading room", "reading-room-public"))
+        + [("Site preview (lab)", f"{_LAB}/findyourfeathers-public-preview/")],
+        "own": []},
+    "taylordwraps": {
+        "short": "Taylor'd Wraps", "portal": "https://taylordwraps.github.io/",
+        "built": _org_pages("taylordwraps", ("AstroLog", "changelog-astro-public"), ("Reading room", "reading-room-public"),
+                            ("Procedures", "ops-standard-operating-procedures-public"))
+        + [("The Car Show (lab)", f"{_LAB}/taylordwraps-public-preview/"),
+           ("Site preview (lab)", f"{_LAB}/taylordwraps-nextjs-preview/")],
+        "own": [("taylordwraps.com", "https://taylordwraps.com/")]},
+    "WILSONSLAWNMAINTENANCE": {
+        "short": "Wilson's Lawn", "portal": "https://wilsonslawnmaintenance.github.io/",
+        "built": _org_pages("wilsonslawnmaintenance", ("AstroLog", "changelog-astro-public"),
+                            ("Reading room", "reading-room-public"))
+        + [("Site and AI assistant (lab)", f"{_LAB}/wilson-lawn-ai-assist-public/")],
+        "own": []},
+}
+
 # Fortuna, the maintainer's own trading desk, on the same list (Christopher, Dec 16, 2026).
 FORTUNA_LINKS = [
     ("trading-assistant home", "https://drasticstatic.github.io/trading-assistant-public-preview/"),
@@ -166,7 +253,10 @@ def org_directory_md() -> str:
            "", "| Organization | GitHub home | Website | What it is | Role |", "|---|---|---|---|---|"]
     for login, name, site, what, role in ORG_DIRECTORY:
         web = f"[{site.split('//', 1)[-1].rstrip('/')}]({site})" if site else "—"
-        out.append(f"| **{name}** | [github.com/{login}](https://github.com/{login}) | {web} | {what} | {role} |")
+        portal = ORG_SITES.get(login, {}).get("portal", "")
+        home = f"[github.com/{login}](https://github.com/{login})" + (f" · [portal]({portal})" if portal and portal != site
+                                                                         else "")
+        out.append(f"| **{name}** | {home} | {web} | {what} | {role} |")
     links = " · ".join(f"[{label}]({url})" for label, url in FORTUNA_LINKS)
     out.append(f"| **Fortuna** (trading desk) | [github.com/drasticstatic](https://github.com/drasticstatic) | {links} "
                f"| {FORTUNA_WHAT} | The maintainer's own work. |")
@@ -175,21 +265,64 @@ def org_directory_md() -> str:
 
 
 def org_directory_html() -> str:
-    """The same list for the page, open by default: one line per organisation, linked to its GitHub home."""
+    """The same list for the page: one row of small buttons, each opening a window for its organisation (description,
+    the maintainer's part, and buttons to its GitHub home, entry portal, the sites built for it and its own website).
+    Paper gets a compact one-line-per-organisation list instead, since a window cannot be printed."""
     e = _html_escape
-    items = []
-    for login, name, site, what, role in ORG_DIRECTORY:
-        web = (f' &middot; <a target="_blank" rel="noopener" href="{e(site)}">{e(site.split("//", 1)[-1].rstrip("/"))}</a>'
-               if site else "")
-        items.append(f'<li><a class="org-name" target="_blank" rel="noopener" href="https://github.com/{e(login)}">'
-                     f'{e(name)}</a> <span class="org-meta">github.com/{e(login)}{web}</span><br>'
-                     f'<span class="org-what">{e(what)}</span> <span class="org-role">{e(role)}</span></li>')
-    links = " &middot; ".join(f'<a target="_blank" rel="noopener" href="{e(u)}">{e(l)}</a>' for l, u in FORTUNA_LINKS)
-    items.append(f'<li><a class="org-name" target="_blank" rel="noopener" href="{e(FORTUNA_LINKS[0][1])}">Fortuna '
-                 f'(trading desk)</a> <span class="org-meta">{links}</span><br>'
-                 f'<span class="org-what">{e(FORTUNA_WHAT)}</span></li>')
-    return ('<details class="orgs" open><summary>Organizations served &middot; '
-            f'{len(ORG_DIRECTORY)} GitHub homes and Fortuna</summary><ul class="org-list">' + "".join(items) + "</ul></details>")
+    a = lambda label, url, cls="org-btn": (f'<a class="{cls}" target="_blank" rel="noopener" href="{e(url)}">'
+                                           f'{e(label)}</a>')
+    chips, dialogs, paper = [], [], []
+    for i, (login, name, site, what, role) in enumerate(ORG_DIRECTORY):
+        info = ORG_SITES.get(login, {})
+        oid = f"org-{i}"
+        avatar = (f'<img src="https://github.com/{e(login)}.png?size=48" alt="" width="18" height="18" loading="lazy" '
+                  f'decoding="async">')
+        chips.append(f'<button type="button" class="org-chip" data-org="{oid}" aria-haspopup="dialog">{avatar}'
+                     f'{e(info.get("short", name))}</button>')
+        btns = [a("GitHub home", f"https://github.com/{login}")]
+        if info.get("portal"):
+            btns.append(a("Entry portal", info["portal"]))
+        body = [f'<div class="org-btns">{"".join(btns)}</div>']
+        if not info.get("portal"):
+            body.append('<p class="org-note">Its entry portal on GitHub is being prepared and is not published yet.</p>')
+        if info.get("built"):
+            body.append('<p class="org-k">Sites the maintainer built for it</p><div class="org-links">'
+                        + "".join(a(l, u, "org-link") for l, u in info["built"]) + "</div>")
+        if info.get("own"):
+            body.append('<p class="org-k">Its own website</p><div class="org-links">'
+                        + "".join(a(l, u, "org-link") for l, u in info["own"]) + "</div>")
+        dialogs.append(f'<dialog class="org-modal" id="{oid}" aria-labelledby="{oid}-t">'
+                       '<button type="button" class="org-x" aria-label="Close">&#10005;</button>'
+                       f'<h3 id="{oid}-t">{avatar}{e(name)}</h3><p class="org-what">{e(what)}</p>'
+                       f'<p class="org-role"><b>The maintainer\'s part:</b> {e(role)}</p>' + "".join(body) + "</dialog>")
+        extra = (f" &middot; {e(info['portal'].split('//', 1)[-1].rstrip('/'))}" if info.get("portal") else "")
+        web = f" &middot; {e(site.split('//', 1)[-1].rstrip('/'))}" if site and site != info.get("portal") else ""
+        paper.append(f"<li><b>{e(name)}</b> &middot; github.com/{e(login)}{extra}{web}. {e(what)} {e(role)}</li>")
+    fid = "org-fortuna"
+    chips.append(f'<button type="button" class="org-chip org-chip-own" data-org="{fid}" aria-haspopup="dialog">'
+                 '<span class="org-glyph" aria-hidden="true">&#10022;</span>Fortuna</button>')
+    dialogs.append(f'<dialog class="org-modal" id="{fid}" aria-labelledby="{fid}-t">'
+                   '<button type="button" class="org-x" aria-label="Close">&#10005;</button>'
+                   f'<h3 id="{fid}-t"><span class="org-glyph" aria-hidden="true">&#10022;</span>Fortuna (trading desk)</h3>'
+                   f'<p class="org-what">{e(FORTUNA_WHAT)}</p>'
+                   '<p class="org-role"><b>The maintainer\'s part:</b> the maintainer\'s own work.</p>'
+                   f'<div class="org-btns">{a("GitHub home", "https://github.com/drasticstatic")}'
+                   f'{a(FORTUNA_LINKS[0][0], FORTUNA_LINKS[0][1])}</div>'
+                   '<p class="org-k">Its pages</p><div class="org-links">'
+                   + "".join(a(l, u, "org-link") for l, u in FORTUNA_LINKS[1:]) + "</div></dialog>")
+    paper.append("<li><b>Fortuna (trading desk)</b> &middot; "
+                 + " &middot; ".join(e(u.split("//", 1)[-1].rstrip("/")) for _, u in FORTUNA_LINKS)
+                 + f". {e(FORTUNA_WHAT)}</li>")
+    script = ("<script>(function(){var d=document;"
+              "d.querySelectorAll('.org-chip').forEach(function(b){b.addEventListener('click',function(){"
+              "var m=d.getElementById(b.getAttribute('data-org'));if(m&&typeof m.showModal==='function')m.showModal();});});"
+              "d.querySelectorAll('.org-modal').forEach(function(m){m.addEventListener('click',function(ev){"
+              "if(ev.target===m)m.close();});var x=m.querySelector('.org-x');"
+              "if(x)x.addEventListener('click',function(){m.close();});});})();</script>")
+    return ('<section class="orgs" aria-label="Organizations served"><p class="orgs-h">Organizations served &middot; '
+            f'{len(ORG_DIRECTORY)} GitHub homes and Fortuna <span class="orgs-sub">tap one for its homes and sites</span>'
+            '</p><div class="org-chips">' + "".join(chips) + '</div><ul class="org-paper">' + "".join(paper) + "</ul>"
+            + "".join(dialogs) + script + "</section>")
 
 # Public-preview publishing target. Cross-links in every generated markdown
 # resolve to GitHub blob URLs on this mirror (the privacy-preserving lane the
@@ -1497,17 +1630,41 @@ button.cta.expandall:hover { filter:brightness(1.12); background:#111c33; }
 .month:not([open]) > summary .cta.monthtoggle { display:none; }
 .deck { margin:14px auto 4px; max-width:46rem; color:var(--text);
   font-size:.9rem; line-height:1.6; }
-/* Organizations served: one line each, linked to its GitHub home (Dec 16, 2026). */
-.orgs { margin:14px auto 8px; max-width:46rem; text-align:left; background:var(--panel);
-  border:1px solid rgba(56,189,248,.22); border-radius:14px; padding:10px 16px; }
-.orgs > summary { font-weight:700; color:var(--accent); font-size:.92rem; }
-.org-list { list-style:none; margin:8px 0 2px; padding:0; }
-.org-list li { padding:7px 0; border-top:1px solid rgba(148,163,184,.16); font-size:.84rem; line-height:1.5; }
-.org-list a { color:var(--accent); }
-.org-list .org-name { font-weight:700; }
-.org-meta { color:var(--muted); font-size:.76rem; }
-.org-what { color:var(--text); }
-.org-role { color:var(--muted); }
+/* Organizations served: one row of small buttons, each opening its organisation's window (Dec 17, 2026). */
+.orgs { margin:12px auto 6px; max-width:46rem; text-align:center; }
+.orgs-h { margin:0 0 7px; font-weight:700; color:var(--accent); font-size:.86rem; }
+.orgs-sub { font-weight:400; color:var(--muted); font-size:.74rem; margin-left:4px; }
+.org-chips { display:flex; flex-wrap:wrap; justify-content:center; gap:6px; }
+.org-chip { display:inline-flex; align-items:center; gap:6px; padding:4px 10px 4px 5px; border-radius:999px;
+  border:1px solid rgba(56,189,248,.28); background:var(--panel); color:var(--text); font:inherit; font-size:.76rem;
+  line-height:1.2; cursor:pointer; transition:border-color .15s, background .15s; }
+.org-chip:hover, .org-chip:focus-visible { border-color:var(--accent); background:rgba(56,189,248,.12); outline:none; }
+.org-chip img, .org-modal h3 img { width:18px; height:18px; border-radius:50%; background:#fff; flex:0 0 18px; }
+.org-glyph { display:inline-grid; place-items:center; width:18px; height:18px; border-radius:50%;
+  background:rgba(129,140,248,.25); color:#c7d2fe; font-size:.7rem; flex:0 0 18px; }
+.org-chip-own { border-color:rgba(129,140,248,.4); }
+.org-paper { display:none; }
+.org-modal { max-width:min(34rem,92vw); width:100%; padding:18px 20px 16px; border-radius:16px; text-align:left;
+  border:1px solid rgba(56,189,248,.3); background:#0b1324; color:var(--text); box-shadow:0 18px 60px rgba(0,0,0,.6); }
+.org-modal::backdrop { background:rgba(2,6,23,.72); -webkit-backdrop-filter:blur(3px); backdrop-filter:blur(3px); }
+.org-modal h3 { display:flex; align-items:center; gap:8px; margin:0 26px 8px 0; font-size:1.02rem; color:var(--accent); }
+.org-modal h3 img, .org-modal h3 .org-glyph { width:26px; height:26px; flex:0 0 26px; }
+.org-x { position:absolute; top:10px; right:12px; background:none; border:0; color:var(--muted); font-size:1rem;
+  cursor:pointer; padding:4px; }
+.org-x:hover { color:var(--text); }
+.org-what { margin:0 0 6px; font-size:.88rem; line-height:1.5; }
+.org-role { margin:0 0 10px; font-size:.84rem; line-height:1.5; color:var(--muted); }
+.org-role b { color:var(--text); font-weight:600; }
+.org-btns { display:flex; flex-wrap:wrap; gap:8px; margin:0 0 10px; }
+.org-btn { display:inline-block; padding:6px 12px; border-radius:10px; background:rgba(56,189,248,.16);
+  border:1px solid rgba(56,189,248,.45); color:var(--accent); font-size:.8rem; font-weight:600; text-decoration:none; }
+.org-btn:hover { background:rgba(56,189,248,.28); }
+.org-k { margin:8px 0 5px; font-size:.7rem; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); }
+.org-links { display:flex; flex-wrap:wrap; gap:5px; }
+.org-link { display:inline-block; padding:3px 9px; border-radius:999px; border:1px solid var(--border);
+  color:var(--text); font-size:.74rem; text-decoration:none; }
+.org-link:hover { border-color:var(--accent); color:var(--accent); }
+.org-note { margin:0 0 8px; font-size:.78rem; color:var(--muted); font-style:italic; }
 summary { cursor:pointer; list-style:none; }
 summary::-webkit-details-marker { display:none; }
 /* Month accordion: a single glass panel. ONE consistent translucent fill +
@@ -1761,6 +1918,11 @@ td.eq .eq-label { display:block; color:var(--muted); font-size:.78rem; }
   .month[open] > .week, .week[open] > .tablewrap, .week[open] > .empty
     { animation:none !important; }
   *::-webkit-scrollbar { display:none; }
+  .org-chips, .org-modal, .orgs-sub { display:none !important; }
+  .orgs { text-align:left; max-width:100%; }
+  .orgs-h { color:#000; }
+  .org-paper { display:block; margin:4px 0 8px; padding-left:16px; font-size:8.5pt; color:#000; }
+  .org-paper li { margin:1px 0; }
 }
 """
 
